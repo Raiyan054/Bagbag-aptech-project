@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BAGSBAGS</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/flickity/2.2.2/flickity.min.css"
+    />
+  </head>
+  <body>
+    <div class="navbar-container">
+      <div class="marquee">
+        <marquee behavior="scroll" direction="left"
+          >🎉 Mega Sale Alert! Buy 1 Get 1 FREE on select handbags! 🛍💃 Offer
+          ends soon!</marquee
+        >
+      </div>
+      <div class="navbar-menu">
+        <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+        <div class="logo-section">
+          <img src="/image/logo.png" alt="Company Logo" class="logo" />
+          <h2>Bag Bag</h2>
+        </div>
+        <ul class="menu">
+          <li><a href="./home.html">Home</a></li>
+          <li class="dropdown">
+            <a href="#">Categories</a>
+            <ul class="dropdown-menu">
+              <li><a href="/handbag.html">Handbags </a></li>
+              <li><a href="/sling.html">Sling Bags </a></li>
+              <li><a href="/backpack.html">Back packs</a></li>
+              <li><a href="/laptop.html">Laptop Bags </a></li>
+              <li><a href="/travel.html">Travel Bags</a></li>
+            </ul>
+          </li>
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./contact.html">Contact Us</a></li>
+        </ul>
+        <div class="icons">
+          <input type="text" placeholder="SEARCH" />
+          <a href="#"><i class="fas fa-search"></i></a>
+          <a href="./login.html"><i class="fas fa-user"></i></a>
+          <a href="#"><i class="fas fa-shopping-cart"></i></a>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div class="mobile-menu">
+        <a href="./home.html">Home</a>
+        <a href="#" id="mobile-categories-btn"
+          >Categories <i class="fas fa-chevron-down"></i
+        ></a>
+        <div class="mobile-dropdown" id="mobile-categories">
+          <a href="/handbag.html">Handbags</a>
+          <a href="/sling.html">Sling Bags</a>
+          <a href="backpack.html">Back packs</a>
+          <a href="/laptop.html">Laptop Bags</a>
+          <a href="/travel.html">Travel Bags</a>
+        </div>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+
+        <a href="./contact.html">Contact Us</a>
+      </div>
+    </div>
+
+    <!-- carasoul  -->
+    <div
+      class="carousel"
+      data-flickity='{ "wrapAround": true, "autoPlay": 3000 }'
+    >
+      <div
+        class="carousel-cell"
+        style="background-image: url('/image/cara-laptop.jpg')"
+      >
+        <div class="overlay">
+          <h2><a href="/laptop.html">Laptop Bags</a></h2>
+          <p>
+            A laptopbag is a protective carrying case designed to hold a laptop
+            and its accessories. It comes in various styles like backpacks,
+            briefcases, or sleeves for easy transport.
+          </p>
+        </div>
+      </div>
+      <div
+        class="carousel-cell"
+        style="background-image: url('/image/cara-handbag.jpg')"
+      >
+        <div class="overlay">
+          <h2><a href="handbag.html">Hand Bags</a></h2>
+          <p>
+            A handbag is a small to medium-sized bag used by women to carry
+            personal items such as money, keys, makeup, and a phone. It's both a
+            functional accessory and a fashion statement.
+          </p>
+        </div>
+      </div>
+      <div
+        class="carousel-cell"
+        style="background-image: url('/image/cara-sling.jpg')"
+      >
+        <div class="overlay">
+          <h2><a href="sling.html">Sling Bag</a></h2>
+          <p>
+            A sling bag is a single-strap backpack worn diagonally across the
+            chest or back, offering compact storage and easy access. It’s ideal
+            for carrying essentials while keeping hands free.
+          </p>
+        </div>
+      </div>
+      <div
+        class="carousel-cell"
+        style="background-image: url('/image/cara-back\ pack.jpg')"
+      >
+        <div class="overlay">
+          <h2><a href="/backpack.html">Back Pack</a></h2>
+          <p>
+            A backpack is a bag with two shoulder straps designed to carry
+            belongings on the back, offering hands-free convenience and balanced
+            weight distribution. It's commonly used for school, travel, or
+            outdoor activities.
+          </p>
+        </div>
+      </div>
+      <div
+        class="carousel-cell"
+        style="background-image: url('/image/cara-travel.jpg')"
+      >
+        <div class="overlay">
+          <h2><a href="/travel.html">Travel Bags</a></h2>
+          <p>
+            A **travel bag** is a spacious, durable bag designed to carry
+            clothing, accessories, and essentials during trips. It comes in
+            various styles like suitcases, duffels, or backpacks for convenient
+            transportation.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="sub-heading">New Arrival</h2>
+    <div class="home-card-container">
+      <div class="card">
+        <img src="./image/laptop-1.jpg" alt="Laptop Bag" />
+        <div class="card-content">
+          <h3 class="product-name">Premium Laptop Bag</h3>
+          <p class="product-description">
+            Stylish and durable, perfect for business and travel.
+          </p>
+          <p class="price">Price <ins>Rs 1199</ins></p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="/image/back-8.jpg" alt="Luxury Designer Backpack" />
+        <div class="card-content">
+          <h3 class="product-name">Luxury Designer Backpack</h3>
+          <p class="product-description">
+            High-end materials with a premium aesthetic.
+          </p>
+          <p class="price">Price <ins>Rs 2999</ins></p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="/image/handbag-2.avif" alt="Classic Leather Handbag" />
+        <div class="card-content">
+          <h3 class="product-name">Classic Leather Handbag</h3>
+          <p class="product-description">
+            Premium quality leather with a timeless design.
+          </p>
+          <p class="price">Price <ins>Rs 1899</ins></p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="/image/sling-2.jpg" alt="Leather Crossbody Sling" />
+        <div class="card-content">
+          <h3 class="product-name">Leather Crossbody Sling</h3>
+          <p class="product-description">
+            Premium leather finish with an adjustable strap for comfort.
+          </p>
+          <p class="price">
+            <span class="label"> Price </span>
+            <ins>Rs 1799</ins>
+          </p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="/image/travel-4.jpg" alt="Smart Trolley Bag" />
+        <div class="card-content">
+          <h3 class="product-name">Smart Trolley Bag</h3>
+          <p class="product-description">
+            Easy-to-carry rolling bag with multiple compartments.
+          </p>
+          <p class="price">Price <ins>Rs 2199</ins></p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="./image/laptop-2.jpg" alt="ProTech Laptop Bag" />
+        <div class="card-content">
+          <h3 class="product-name">ProTech Laptop Bag</h3>
+          <p class="product-description">
+            Sleek and modern design with extra padding for ultimate laptop
+            protection.
+          </p>
+          <p class="price">Price <ins>Rs 1799</ins></p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="sub-heading">Sale 30% OFF</h2>
+    <div class="home-card-container">
+      <div class="card">
+        <img src="/image/sling-8.jpg" alt="Waterproof Utility Sling" />
+        <div class="card-content">
+          <h3 class="product-name">Waterproof Utility Sling</h3>
+          <p class="product-description">
+            Weather-resistant material with multiple compartments.
+          </p>
+          <p class="price">
+            <span class="sale-tag">Sale 30% OFF</span>
+            <span class="label">Price</span>
+            <del>Rs 2499</del>
+            <ins>Rs 1749</ins>
+          </p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./image/laptop-8.jpg" alt="UrbanGear Laptop Bag" />
+        <div class="card-content">
+          <h3 class="product-name">UrbanGear Laptop Bag</h3>
+          <p class="product-description">
+            Lightweight and compact, perfect for students and professionals on
+            the go.
+          </p>
+          <p class="price">
+            <span class="sale-tag">Sale 30% OFF</span>
+            <span class="label">Price</span>
+            <del>Rs 2999</del>
+            <ins>Rs 2099</ins>
+          </p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="/image/handbag-1.jpg" alt="Elegant Tote Bag" />
+        <div class="card-content">
+          <h3 class="product-name">Elegant Tote Bag</h3>
+          <p class="product-description">
+            Spacious and stylish, perfect for everyday use.
+          </p>
+          <p class="price">
+            <span class="sale-tag">Sale 30% OFF</span>
+            <span class="label">Price</span>
+            <del>Rs 1899</del>
+            <ins>Rs 1329</ins>
+          </p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="banner-image">
+      <img src="/image/banner-images.jpg" alt="banner" class="banner-img" />
+      <div class="banner-text"><a href="gallery.html">Categories</a></div>
+    </div>
+    <div class="card-container" style="margin-bottom: 0px;">
+     
+      <div class="card">
+        <img src="/image/travel-1.jpg" alt="Voyager Travel Bag" />
+        <div class="card-content">
+          <h3 class="product-name">Voyager Travel Bag</h3>
+          <p class="product-description">
+            Spacious and durable, perfect for long trips.
+          </p>
+          <p class="price">Price <ins>Rs 1199</ins></p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="/image/back-8.jpg" alt="Luxury Designer Backpack" />
+        <div class="card-content">
+          <h3 class="product-name">Luxury Designer Backpack</h3>
+          <p class="product-description">
+            High-end materials with a premium aesthetic.
+          </p>
+          <p class="price">Price <ins>Rs 2999</ins></p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="./image/laptop-2.jpg" alt="ProTech Laptop Bag" />
+        <div class="card-content">
+          <h3 class="product-name">ProTech Laptop Bag</h3>
+          <p class="product-description">
+            Sleek and modern design with extra padding for ultimate laptop
+            protection.
+          </p>
+          <p class="price">Price <ins>Rs 1799</ins></p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="/image/handbag-7.jpg" alt="Minimalist Work Bag" />
+        <div class="card-content">
+          <h3 class="product-name">Minimalist Work Bag</h3>
+          <p class="product-description">
+            Simple yet professional, suitable for office use.
+          </p>
+          <p class="price">Price <ins>Rs 2199</ins></p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="./image/laptop-1.jpg" alt="Laptop Bag" />
+        <div class="card-content">
+          <h3 class="product-name">Premium Laptop Bag</h3>
+          <p class="product-description">
+            Stylish and durable, perfect for business and travel.
+          </p>
+          <p class="price">Price <ins>Rs 1199</ins></p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="/image/back-2.jpg" alt="Classic Leather Backpack" />
+        <div class="card-content">
+          <h3 class="product-name">Classic Leather Backpack</h3>
+          <p class="product-description">
+            Premium leather finish with a timeless design.
+          </p>
+          <p class="price">Price <ins>Rs 1799</ins></p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="./image/laptop-5.jpg" alt="Casual Laptop Backpack" />
+        <div class="card-content">
+          <h3 class="product-name">Casual Laptop Backpack</h3>
+          <p class="product-description">
+            Modern, multipurpose backpack with ample storage.
+          </p>
+          <p class="price">Price <ins>Rs 2299</ins></p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="/image/travel-8.jpg" alt="Luxury Leather Travel Bag" />
+        <div class="card-content">
+          <h3 class="product-name">Luxury Leather Travel Bag</h3>
+          <p class="product-description">
+            Elegant leather craftsmanship for a premium experience.
+          </p>
+          <p class="price">Price <ins>Rs 2199</ins></p>
+          <div class="btn-container">
+            <div class="btn"><a href="">BUY NOW</a></div>
+            <div class="btn"><a href="">ADD TO CART</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="see-more"><a href="/gallery.html">See More Bag</a></div>
+    <!-- Testimonials Session Starts -->
+
+  <section class="testimonial-section">
+    <div class="testimonial-head">
+      <h2>What Our Customers Say</h2>
+    </div>
+
+    <div class="testimonial-container">
+      <!-- Testimonial 1 -->
+      <div class="testimonial-card">
+        <img src="./image/testimonail-1.jpg" alt="Customer 1" class="testimonial-img">
+        <div class="testimonial-content">
+          <p>"This service is amazing! I had a wonderful experience and will definitely recommend it to my friends."</p>
+          <h4>John Doe</h4>
+          <p class="testimonial-role">Customer</p>
+        </div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="testimonial-card">
+        <img src="./image/testimonail-2.jpg" alt="Customer 2" class="testimonial-img">
+        <div class="testimonial-content">
+          <p>"A fantastic product! It exceeded my expectations and I couldn't be happier."</p>
+          <h4>Jane Smith</h4>
+          <p class="testimonial-role">Customer</p>
+        </div>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="testimonial-card">
+        <img src="./image/testimonail-3.jpg" alt="Customer 3" class="testimonial-img">
+        <div class="testimonial-content">
+          <p>"Excellent customer service and a great experience overall. Highly recommended!"</p>
+          <h4>Emily Johnson</h4>
+          <p class="testimonial-role">Customer</p>
+        </div>
+      </div>
+
+      <!-- Testimonial 4 -->
+      <div class="testimonial-card">
+        <img src="./image/testimonail-4.jpg" alt="Customer 4" class="testimonial-img">
+        <div class="testimonial-content">
+          <p>"I love this! It has made my life so much easier. Thank you for such a great product!"</p>
+          <h4>Michael Brown</h4>
+          <p class="testimonial-role">Customer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Testimonials Session Ends -->
+    <div class="mfg-about-container">
+      <div class="mfg-about-header">
+        <h1 class="mfg-about-title">About Bag Bag</h1>
+      </div>
+
+      <div class="mfg-features-grid">
+        <div class="mfg-feature-card">
+          <h2 class="mfg-feature-heading">Built to Last</h2>
+          <p class="mfg-feature-desc">
+            Our products are crafted for durability, with expert craftsmanship
+            and smart design. We even repair mechanisms and replace worn-out
+            parts to extend their life.
+          </p>
+        </div>
+
+        <div class="mfg-feature-card">
+          <h2 class="mfg-feature-heading">Ethically Made</h2>
+          <p class="mfg-feature-desc">
+            We prioritize sustainability, natural materials, and fair production
+            practices that protect both workers and the environment.
+          </p>
+        </div>
+
+        <div class="mfg-feature-card">
+          <h2 class="mfg-feature-heading">Carefully Curated</h2>
+          <p class="mfg-feature-desc">
+            From premium materials to time-tested techniques, we partner with
+            skilled artisans to bring you products that elevate everyday life.
+          </p>
+        </div>
+
+        <div class="mfg-feature-card">
+          <h2 class="mfg-feature-heading">Experience In-Person</h2>
+          <p class="mfg-feature-desc">
+            Visit our stores to explore our collection and learn the stories
+            behind each item. Our experts are happy to guide you.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3><i class="fa-solid fa-bag-shopping"></i> BAG BAG</h3>
+          <p>We provide high-quality bags for all your needs.</p>
+        </div>
+        <div class="footer-column">
+          <h3>Products</h3>
+          <a href="/handbag.html">Handbags</a>
+          <a href="/sling.html">Sling Bags</a>
+          <a href="backpack.html">Back packs</a>
+          <a href="/laptop.html">Laptop Bags</a>
+          <a href="/travel.html">Travel Bags</a>
+        </div>
+        <div class="footer-column">
+          <h3>Useful Links</h3>
+          <a href="/about.html">About Us</a>
+          <a href="/contact.html">Contact us</a>
+          <a href="/feedback.html">Feed back </a>
+          <a href="#"></a>
+        </div>
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <p><i class="fas fa-home"></i> New York, NY 10012, US</p>
+          <p><i class="fas fa-envelope"></i> info@example.com</p>
+          <p><i class="fas fa-phone"></i> +1 234 567 88</p>
+          <p><i class="fas fa-print"></i> +1 234 567 89</p>
+        </div>
+      </div>
+      <div class="social-icons">
+        <a
+          href="https://www.facebook.com"
+          target="_blank
+        "
+          ><i class="fab fa-facebook-f"></i
+        ></a>
+        <a
+          href="https://www.twitter.com"
+          target="_blank
+        "
+          ><i class="fab fa-twitter"></i
+        ></a>
+        <a
+          href="https://www.google.com"
+          target="_blank
+        "
+          ><i class="fab fa-google"></i
+        ></a>
+        <a
+          href="https://www.instagram.com"
+          target="_blank
+        "
+          ><i class="fab fa-instagram"></i
+        ></a>
+        <a
+          href="https://www.linkedin.com"
+          target="_blank
+        "
+          ><i class="fab fa-linkedin"></i
+        ></a>
+        <a
+          href="https://www.github.com"
+          target="_blank
+        "
+          ><i class="fab fa-github"></i
+        ></a>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 <i>Bag</i>bag store. All Rights Reserved.</p>
+      </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flickity/2.2.2/flickity.pkgd.min.js"></script>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
